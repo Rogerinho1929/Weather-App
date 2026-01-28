@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Weather_App.MainPage">
+
+    <VerticalStackLayout Padding="20" Spacing="10">
+
+        <Label 
+            Text="Previsão do Tempo"
+            FontSize="24"
+            HorizontalOptions="Center"/>
+
+        <Entry 
+            x:Name="CityEntry"
+            Placeholder="Digite a cidade (ex: sao-paulo)" />
+
+        <Button 
+            Text="Buscar previsão"
+            Clicked="OnGetWeather" />
+
+        <CollectionView x:Name="WeatherList">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Padding="10" Margin="5">
+                        <VerticalStackLayout>
+                            <Label Text="{Binding Data}" FontAttributes="Bold"/>
+                            <Label Text="{Binding Condicao}"/>
+                            <Label Text="Máx: {Binding Maxima}°C"/>
+                            <Label Text="Mín: {Binding Minima}°C"/>
+                            <Image Source="{Binding Icone}" HeightRequest="50"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </VerticalStackLayout>
+</ContentPage>

@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="Weather App/Weather App.Droid/Weather App.Droid.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Weather App/Weather App.iOS/Weather App.iOS.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Weather App/Weather App.Mac/Weather App.Mac.csproj">
+    <Deploy />
+  </Project>
+  <Project Path="Weather App/Weather App.WinUI/Weather App.WinUI.csproj">
+    <Platform Project="x64" />
+  </Project>
+  <Project Path="Weather App/Weather App/Weather_App.csproj" />
+</Solution>
